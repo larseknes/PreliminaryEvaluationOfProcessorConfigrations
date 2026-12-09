@@ -44,12 +44,13 @@ the available configurations are called:
 ### compiling and running benchmarks, NB! the CVA6 configurations require 1 verilator thread in order to compile and simulate
 1. ensure that you are in the sims folder, with the correct verilator version and activated the conda environment
 2. run the build command for a CVA6 configurations
+```bash
     make -j 16 run-binary-fast \
-    CONFIG=<configuration>Config \ 
+    CONFIG=<configuration>Config \
     BINARY=chipyard/tests/build/hello.riscv \
     LOADMEM=1 \
-    VERILATOR_THREADS=1 
-
+    VERILATOR_THREADS=1
+```
 ## VexiiRiscv and BOOM configurations
 The available configurations are:
 - SingleLaneVexiiRiscvConfig
@@ -60,12 +61,13 @@ The available configurations are:
 ## VexiiRiscv and BOOM configurations
 1. ensure that you are in the sims folder, with the correct verilator version and activated the conda environment
 2. run the build command with BOOM and VexiiRiscv configurations
-    make -j 16 run-binary-fast \
-    CONFIG=<configuration>Config \ 
-    BINARY=chipyard/tests/build/hello.riscv \
-    LOADMEM=1 \
+```bash
+    make -j 16 run-binary-fast \\
+    CONFIG=<configuration>Config \\ 
+    BINARY=chipyard/tests/build/hello.riscv \\
+    LOADMEM=1 \\
     VERILATOR_THREADS=8
-
+```
 If you have already changed the Verilator version you can either start a new terminal and set the source to env.sh again or you can do the following:
 - unset VERILATOR_ROOT
 - source env.sh

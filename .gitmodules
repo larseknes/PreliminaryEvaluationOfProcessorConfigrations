@@ -15,7 +15,7 @@
 	url = https://github.com/ucb-bar/constellation.git
 [submodule "generators/cva6"]
 	path = generators/cva6
-	url = https://github.com/ucb-bar/cva6-wrapper.git
+	url = git@github.com:larseknes/CVA6Wrapper.git
 [submodule "generators/diplomacy"]
 	path = generators/diplomacy
 	url = https://github.com/chipsalliance/diplomacy.git
@@ -165,7 +165,7 @@
 	url = https://github.com/riscv-tacit/tacit.git
 [submodule "generators/radiance"]
 	path = generators/radiance
-	url = https://github.com/ucb-bar/radiance.git
+	url = git@github.com:larseknes/VexiiRiscvWrapper.git
 [submodule "software/spec2026"]
 	path = software/spec2026
 	url = https://github.com/ucb-bar/spec2026-workload.git

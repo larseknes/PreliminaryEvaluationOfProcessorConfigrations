@@ -74,8 +74,8 @@ HELP_SIMULATION_VARIABLES += \
 #########################################################################################
 # verilator/cxx binary and flags
 #########################################################################################
-VERILATOR := verilator --main --timing --cc --exe
-
+#VERILATOR := verilator --main --timing --cc --exe --debug --gdbbt -CFLAGS -O3
+VERILATOR := verilator --main --timing --cc --exe #<-- main running one
 #----------------------------------------------------------------------------------------
 # user configs
 #----------------------------------------------------------------------------------------

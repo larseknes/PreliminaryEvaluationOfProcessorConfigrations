@@ -153,7 +153,7 @@
 	url = https://github.com/ucb-bar/firrtl2.git
 [submodule "generators/vexiiriscv"]
 	path = generators/vexiiriscv
-	url = https://github.com/ucb-bar/vexiiriscv-tile.git
+	url = git@github.com:larseknes/VexiiRiscvWrapper.git
 [submodule "software/zephyrproject/zephyr"]
 	path = software/zephyrproject/zephyr
 	url = https://github.com/ucb-bar/zephyr.git

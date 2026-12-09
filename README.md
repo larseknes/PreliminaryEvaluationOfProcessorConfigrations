@@ -45,7 +45,7 @@ the available configurations are called:
 1. ensure that you are in the sims folder, with the correct verilator version and activated the conda environment
 2. run the build command for a CVA6 configurations
     make -j 16 run-binary-fast \
-    CONFIG=(smaller|default|bigger)CVA6Config \ 
+    CONFIG=<configuration>Config \ 
     BINARY=chipyard/tests/build/hello.riscv \
     LOADMEM=1 \
     VERILATOR_THREADS=1 
@@ -61,7 +61,7 @@ The available configurations are:
 1. ensure that you are in the sims folder, with the correct verilator version and activated the conda environment
 2. run the build command with BOOM and VexiiRiscv configurations
     make -j 16 run-binary-fast \
-    CONFIG=(smaller|default|bigger)Config \ 
+    CONFIG=<configuration>Config \ 
     BINARY=chipyard/tests/build/hello.riscv \
     LOADMEM=1 \
     VERILATOR_THREADS=8
